@@ -25,22 +25,17 @@ while True:
 
 numbers = []
 
-try:
-    for i in range(5):
-        try:
-            num = int(input(f"Enter number {i + 1}: "))
-        except ValueError:
-            raise ValueError("Please enter a number.")
-        numbers.append(num)
-
-except ValueError:
-    print("please enter valid value")
-
-else:
-    print("Average:", sum(numbers) // len(numbers))
-
-finally:
-    print("მონაცემების შემოწმება დასრულებულია!")
+for _ in range(5):
+    try:
+        number = int(input("Please enter your number: "))
+        
+        numbers.append(number)
+    except ValueError:
+        raise ValueError("Invalid Value!")
+    else:
+        print(sum(numbers) / len(numbers))
+    finally:
+        print("Data verification is complete.")
 
 # 4) შექმენით მაღაზიის ინვენტარის მართვის პროგრამა.
 
